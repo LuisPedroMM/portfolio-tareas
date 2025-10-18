@@ -41,7 +41,7 @@ Este proyecto es un portafolio web que contiene las tareas realizadas en el curs
 5. Abre tu navegador y ve a `http://localhost:3000`
 
 ## Enlace al Sitio Implementado
-Puedes acceder al sitio web implementado en: [https://luipedromm.github.io/portfolio-tareas/](https://luipedromm.github.io/portfolio-tareas/)
+Puedes acceder al sitio web implementado en: [https://luispedromm.github.io/portfolio-tareas/](https://luipedromm.github.io/portfolio-tareas/)
 
 ## Información del Estudiante
 - **Nombre**: Luis Pedro Melchor Martínez
