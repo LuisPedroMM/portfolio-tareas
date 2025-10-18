@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tarea 4: Tipos de prueba</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Tarea 4: Tipos de prueba</h1>
+        <a href="index.html">Volver al Portafolio</a>
+    </header>
+
+    <main>
+        <div class="task-content">
+            <h2>Universidad Mariano Gálvez de Guatemala</h2>
+            <p><strong>Ingeniería en Sistemas</strong></p>
+            <p><strong>Curso:</strong> Aseguramiento de la calidad de software</p>
+            <p><strong>Ing. Carmelo Mayén</strong></p>
+            <p><strong>Luis Pedro Melchor Martínez</strong></p>
+            <p><strong>Carnet:</strong> 1790-21-8236</p>
+
+            <h2>INTRODUCCIÓN</h2>
+            <p>El propósito de este trabajo es investigar y documentar herramientas esenciales para realizar pruebas de software, específicamente pruebas funcionales, de rendimiento y de seguridad. Las pruebas de software son fundamentales en el ciclo de vida del desarrollo de aplicaciones, ya que permiten identificar errores, garantizando el correcto funcionamiento del sistema, mejorar el rendimiento y asegurar la protección contra vulnerabilidades.</p>
+            <p>Las pruebas funcionales se centran en verificar que el software cumpla con los requisitos especificados. Las pruebas de rendimiento evalúan la velocidad, estabilidad, y escalabilidad del sistema bajo diferentes condiciones. Por último, las pruebas de seguridad buscan identificar y mitigar riesgos que pueden comprometer la integridad del software.</p>
+
+            <h2>1. PRUEBAS FUNCIONALES</h2>
+            <p>Las pruebas funcionales validan que el software cumpla con las funcionalidades esperadas según los requisitos del usuario.</p>
+
+            <h3>Herramientas disponibles:</h3>
+
+            <h4>1. Selenium</h4>
+            <h5>Características:</h5>
+            <ul>
+                <li>Soporta múltiples lenguajes de programación (Java, Python, C#).</li>
+                <li>Permite automatizar pruebas en navegadores web.</li>
+                <li>Integración con frameworks como TestNG y JUnit.</li>
+            </ul>
+            <h5>Ventajas:</h5>
+            <ul>
+                <li>Open-Source y amplia comunidad de soporte.</li>
+                <li>Compatibilidad con múltiples plataformas y navegadores.</li>
+            </ul>
+            <h5>Desventajas:</h5>
+            <ul>
+                <li>Requiere conocimientos de programación para configurar pruebas complejas.</li>
+                <li>No es ideal para pruebas de rendimiento o carga.</li>
+            </ul>
+            <h5>Aplicaciones prácticas:</h5>
+            <ul>
+                <li>Automatización de pruebas de regresión en aplicaciones web.</li>
+                <li>Validación de flujos de usuario en entornos de desarrollo continuo.</li>
+            </ul>
+
+            <h4>2. Cucumber</h4>
+            <h5>Características:</h5>
+            <ul>
+                <li>Utiliza lenguaje Gherkin para escribir pruebas en un formato legible.</li>
+                <li>Fomenta la colaboración entre equipos técnicos y no técnicos.</li>
+                <li>Integración con Selenium y otros frameworks.</li>
+            </ul>
+            <h5>Ventajas:</h5>
+            <ul>
+                <li>Facilita la comunicación entre desarrolladores y stakeholders.</li>
+                <li>Pruebas escritas en un lenguaje natural.</li>
+            </ul>
+            <h5>Desventajas:</h5>
+            <ul>
+                <li>Puede ser lento para pruebas muy técnicas.</li>
+                <li>Requiere una curva de aprendizaje para dominar Gherkin.</li>
+            </ul>
+            <h5>Aplicaciones prácticas:</h5>
+            <ul>
+                <li>Pruebas basadas en comportamiento (BDD).</li>
+                <li>Documentación viva de requisitos y pruebas.</li>
+            </ul>
+
+            <h2>2. PRUEBAS DE RENDIMIENTO</h2>
+            <p>Las pruebas de rendimiento evalúan la velocidad, estabilidad y escalabilidad de un sistema bajo carga.</p>
+
+            <h3>Herramientas disponibles:</h3>
+
+            <h4>1. JMeter</h4>
+            <h5>Características:</h5>
+            <ul>
+                <li>Diseñado para pruebas de carga y estrés.</li>
+                <li>Soporta protocolos como HTTP, FTP, JDBC.</li>
+                <li>Interfaz gráfica y opción de línea de comandos.</li>
+            </ul>
+            <h5>Ventajas:</h5>
+            <ul>
+                <li>Open-Source y altamente personalizable.</li>
+                <li>Amplía documentación y plugins disponibles.</li>
+            </ul>
+            <h5>Desventajas:</h5>
+            <ul>
+                <li>Consumo elevado de recursos en pruebas complejas.</li>
+                <li>Curva de aprendizaje para configuraciones avanzadas.</li>
+            </ul>
+            <h5>Aplicaciones prácticas:</h5>
+            <ul>
+                <li>Simulación de tráfico alto en aplicaciones web.</li>
+                <li>Identificación de cuellos de botella en APIs.</li>
+            </ul>
+
+            <h4>2. LoadRunner</h4>
+            <h5>Características:</h5>
+            <ul>
+                <li>Soporta una amplia gama de tecnologías y protocolos.</li>
+                <li>Análisis detallado de resultados con gráficos y métricas.</li>
+                <li>Pruebas en la nube y locales.</li>
+            </ul>
+            <h5>Ventajas:</h5>
+            <ul>
+                <li>Potente para pruebas empresariales a gran escala.</li>
+                <li>Soporte técnico profesional.</li>
+            </ul>
+            <h5>Desventajas:</h5>
+            <ul>
+                <li>Costo elevado para pequeñas empresas.</li>
+                <li>Requiere hardware robusto para ejecutar pruebas complejas.</li>
+            </ul>
+            <h5>Aplicaciones prácticas:</h5>
+            <ul>
+                <li>Prueba de estrés en sistemas críticos.</li>
+                <li>Validación de escalabilidad en entornos empresariales.</li>
+            </ul>
+
+            <h2>3. PRUEBAS DE SEGURIDAD</h2>
+            <p>Las pruebas de seguridad identifican vulnerabilidades y riesgos en el software para protegerlos de ataques.</p>
+
+            <h3>Herramientas disponibles:</h3>
+
+            <h4>1. OWASP ZAP</h4>
+            <h5>Características:</h5>
+            <ul>
+                <li>Herramienta open-source para pruebas de penetración.</li>
+                <li>Escaneo automático de vulnerabilidades.</li>
+                <li>Interfaz gráfica y API para automatización.</li>
+            </ul>
+            <h5>Ventajas:</h5>
+            <ul>
+                <li>Fácil de usar para principiantes.</li>
+                <li>Actualizaciones frecuentes por la comunidad OWASP.</li>
+            </ul>
+            <h5>Desventajas:</h5>
+            <ul>
+                <li>Puede generar falsos positivos.</li>
+                <li>Limitado en comparación con herramientas comerciales.</li>
+            </ul>
+            <h5>Aplicaciones prácticas:</h5>
+            <ul>
+                <li>Identificación de vulnerabilidades comunes (SQL injection, XSS).</li>
+                <li>Pruebas de seguridad en etapas tempranas de desarrollo.</li>
+            </ul>
+
+            <h4>2. Burp Suite</h4>
+            <h5>Características:</h5>
+            <ul>
+                <li>Suites completas para pruebas de seguridad web.</li>
+                <li>Interceptación y manipulación de tráfico HTTP.</li>
+                <li>Escaneo avanzado de vulnerabilidades.</li>
+            </ul>
+            <h5>Ventajas:</h5>
+            <ul>
+                <li>Amplio conjunto de herramientas para profesionales.</li>
+                <li>Soporte para automatización con extensiones.</li>
+            </ul>
+            <h5>Desventajas:</h5>
+            <ul>
+                <li>Versión profesional con costo elevado.</li>
+                <li>Requiere conocimientos avanzados para aprovechar al máximo.</li>
+            </ul>
+            <h5>Aplicaciones prácticas:</h5>
+            <ul>
+                <li>Pruebas de penetración en aplicaciones web.</li>
+                <li>Análisis detallado de vulnerabilidades en APIs.</li>
+            </ul>
+
+            <h2>CONCLUSIONES</h2>
+            <p>Esta investigación destacó la importancia de seleccionar las herramientas adecuadas para cada tipo de prueba, ya que cada una cumple un rol específico, en el aseguramiento de la calidad del software. Las pruebas funcionales garantizan que el software cumpla con los requisitos, las pruebas de rendimiento optimizan la experiencia del usuario, y las pruebas de seguridad protegen contra amenazas.</p>
+            <p>La elección de herramientas como Selenium, JMeter y OWASP ZAP puede marcar la diferencia en el éxito de un proyecto, especialmente cuando se integran desde las etapas iniciales del desarrollo.</p>
+
+            <h2>RECOMENDACIONES</h2>
+            <ul>
+                <li><strong>Selección de herramientas:</strong> Evaluar las necesidades del proyecto, el presupuesto y la experiencia del equipo antes de elegir una herramienta.</li>
+                <li><strong>Integración en el ciclo de vida:</strong> Incorporar pruebas desde las fases tempranas del desarrollo para detectar problemas a tiempo.</li>
+                <li><strong>Capacitación:</strong> Invertir en formación para que el equipo aproveche al máximo las herramientas seleccionadas.</li>
+            </ul>
+
+            <h2>BIBLIOGRAFÍA</h2>
+            <ul>
+                <li>Documentación oficial de Selenium, JMeter y OWASP ZAP.</li>
+                <li>Artículos sobre pruebas de software en sitios como Medium, Stack Overflow.</li>
+                <li>Libros como "The Art of Software Testing" de Glenford J. Myers.</li>
+            </ul>
+
+            <h2>ANEXOS</h2>
+            <div class="images-container">
+                <img src="TAREA 4, TIPOS DE PRUEBA imagn.bmp" alt="Imagen 1" style="max-width: 100%; height: auto; margin-bottom: 20px;">
+                <img src="TAREA 4, TIPOS DE PRUEBA imagn 1.bmp" alt="Imagen 2" style="max-width: 100%; height: auto; margin-bottom: 20px;">
+                <img src="TAREA 4, TIPOS DE PRUEBA imagn 2.bmp" alt="Imagen 3" style="max-width: 100%; height: auto; margin-bottom: 20px;">
+                <img src="TAREA 4, TIPOS DE PRUEBA imagn 3.bmp" alt="Imagen 4" style="max-width: 100%; height: auto; margin-bottom: 20px;">
+                <img src="TAREA 4, TIPOS DE PRUEBA imagn 4.bmp" alt="Imagen 5" style="max-width: 100%; height: auto; margin-bottom: 20px;">
+                <img src="TAREA 4, TIPOS DE PRUEBA imagn 5.bmp" alt="Imagen 6" style="max-width: 100%; height: auto; margin-bottom: 20px;">
+            </div>
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>

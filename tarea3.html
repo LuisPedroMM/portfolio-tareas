@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tarea 3: Guia OWASP, Investigación Planes y Casos de prueba</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Tarea 3: Guia OWASP, Investigación Planes y Casos de prueba</h1>
+        <a href="index.html">Volver al Portafolio</a>
+    </header>
+
+    <main>
+        <div class="task-content">
+            <h3>Primera parte: Guía para mitigar vulnerabilidades OWASP Top 10 – 2021</h3>
+            <p>Esta guía está dirigida a usuarios no técnicos y busca explicar, de manera clara y accesible, las principales vulnerabilidades de seguridad en aplicaciones web y cómo prevenirlas.</p>
+
+            <h4>1. Control de Acceso Roto (Broken Access Control)</h4>
+            <p><strong>Definición:</strong> Ocurre cuando una aplicación no restringe correctamente lo que cada usuario puede ver o hacer. Esto permite que personas sin permisos accedan a información o funciones restringidas.</p>
+            <p><strong>Cómo prevenir o mitigar:</strong> Usar controles de acceso en todas las funciones importantes. Asignar permisos según el rol de cada usuario. No confiar solo en botones o enlaces ocultos; el control debe estar en el servidor.</p>
+
+            <h4>2. Fallos Criptográficos (Cryptographic Failures)</h4>
+            <p><strong>Definición:</strong> Se presentan cuando la información sensible no se protege adecuadamente mediante cifrado.</p>
+            <p><strong>Cómo prevenir o mitigar:</strong> Utilizar cifrado seguro. Evitar algoritmos obsoletos. No guardar contraseñas en texto plano.</p>
+
+            <h4>3. Inyección (Injection)</h4>
+            <p><strong>Definición:</strong> Es cuando un atacante logra enviar comandos o datos maliciosos que la aplicación ejecuta sin validar.</p>
+            <p><strong>Cómo prevenir o mitigar:</strong> Validar y filtrar datos de entrada. Usar sentencias preparadas. No construir comandos con datos sin verificar.</p>
+
+            <h4>4. Diseño Inseguro (Insecure Design)</h4>
+            <p><strong>Definición:</strong> Errores en la planificación de la aplicación que permiten ataques antes de escribir el código.</p>
+            <p><strong>Cómo prevenir o mitigar:</strong> Incluir medidas de seguridad desde el diseño. Analizar riesgos antes de implementar funciones.</p>
+
+            <h4>5. Configuración de Seguridad Incorrecta (Security Misconfiguration)</h4>
+            <p><strong>Definición:</strong> Una aplicación o sistema mal configurado deja abiertas opciones que facilitan ataques.</p>
+            <p><strong>Cómo prevenir o mitigar:</strong> Desactivar funciones innecesarias. Mantener configuración segura por defecto. Revisar y actualizar configuraciones.</p>
+
+            <h4>6. Vulnerabilidades y Componentes Obsoletos (Vulnerable and Outdated Components)</h4>
+            <p><strong>Definición:</strong> Usar librerías o componentes sin actualizar permite que atacantes aprovechen fallos conocidos.</p>
+            <p><strong>Cómo prevenir o mitigar:</strong> Mantener componentes actualizados. Eliminar librerías no usadas. Revisar alertas de seguridad.</p>
+
+            <h4>7. Fallos de Identificación y Autenticación (Identification and Authentication Failures)</h4>
+            <p><strong>Definición:</strong> Ocurre cuando el sistema no maneja bien la autenticación de usuarios.</p>
+            <p><strong>Cómo prevenir o mitigar:</strong> Usar contraseñas seguras. Implementar autenticación de dos factores. Bloquear cuentas tras intentos fallidos.</p>
+
+            <h4>8. Fallos en el Control de Integridad de Software y Datos (Software and Data Integrity Failures)</h4>
+            <p><strong>Definición:</strong> Cuando no se asegura que el software y datos no hayan sido modificados sin autorización.</p>
+            <p><strong>Cómo prevenir o mitigar:</strong> Verificar integridad antes de instalar. Usar firmas digitales. Proteger actualizaciones.</p>
+
+            <h4>9. Fallos en la Monitorización y Registro (Security Logging and Monitoring Failures)</h4>
+            <p><strong>Definición:</strong> Si no se registran y revisan actividades, es difícil detectar ataques.</p>
+            <p><strong>Cómo prevenir o mitigar:</strong> Configurar registros. Revisarlos periódicamente. Establecer alertas para eventos sospechosos.</p>
+
+            <h4>10. Falsificación de Solicitudes del Lado del Servidor (SSRF)</h4>
+            <p><strong>Definición:</strong> Un atacante engaña al servidor para que realice solicitudes no autorizadas.</p>
+            <p><strong>Cómo prevenir o mitigar:</strong> Validar y restringir direcciones que el servidor puede visitar. Usar listas blancas.</p>
+
+            <h3>Glosario de términos</h3>
+            <ul>
+                <li><strong>Cifrado:</strong> Proceso para convertir información en un formato ilegible para protegerla.</li>
+                <li><strong>Autenticación:</strong> Proceso de verificar la identidad de un usuario.</li>
+                <li><strong>Permisos/Roles:</strong> Niveles de acceso que determinan lo que un usuario puede hacer.</li>
+                <li><strong>Componente:</strong> Parte de software que se integra en un sistema.</li>
+                <li><strong>Registro de seguridad:</strong> Historial de eventos y actividades en un sistema.</li>
+            </ul>
+
+            <h3>Segunda parte: Planes y Casos de Prueba</h3>
+            <p><strong>1. ¿Qué son los Planes de Prueba?</strong> Un documento que describe cómo se evaluará un sistema o aplicación.</p>
+            <p><strong>2. ¿Qué son los Casos de Prueba?</strong> Situaciones específicas evaluadas dentro del plan de prueba.</p>
+
+            <h4>Ejemplo de Plan de Pruebas</h4>
+            <table border="1">
+                <tr>
+                    <th>ID</th>
+                    <th>Funcionalidad</th>
+                    <th>Acción de prueba</th>
+                    <th>Resultado esperado</th>
+                </tr>
+                <tr>
+                    <td>TC01</td>
+                    <td>Crear registro</td>
+                    <td>Ingresar datos de un nuevo producto y guardarlo</td>
+                    <td>El producto se guarda y aparece en la lista</td>
+                </tr>
+                <tr>
+                    <td>TC02</td>
+                    <td>Editar registro</td>
+                    <td>Modificar datos de un producto existente</td>
+                    <td>Los cambios se guardan correctamente</td>
+                </tr>
+                <tr>
+                    <td>TC03</td>
+                    <td>Eliminar registro</td>
+                    <td>Borrar un producto de la lista</td>
+                    <td>El producto desaparece de la lista</td>
+                </tr>
+            </table>
+
+            <h4>Ejemplo de Caso de Prueba Detallado</h4>
+            <p><strong>ID:</strong> TC01</p>
+            <p><strong>Función:</strong> Crear registro</p>
+            <p><strong>Pasos:</strong></p>
+            <ol>
+                <li>Ingresar al catálogo.</li>
+                <li>Seleccionar 'Nuevo producto'.</li>
+                <li>Ingresar datos (nombre, precio, descripción).</li>
+                <li>Guardar.</li>
+            </ol>
+            <p><strong>Resultado esperado:</strong> El producto aparece en la lista con los datos ingresados.</p>
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
